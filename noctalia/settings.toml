@@ -1,0 +1,124 @@
+config_version = 16
+
+[bar.default]
+background_opacity = 0.8399999812245369
+border = "surface_container_low"
+border_width = 0.5
+capsule_border_width = 0.5
+capsule_thickness = 0.99999998137354851
+contact_shadow = true
+font_scale = 0.80999998934566975
+margin_ends = 0
+padding = 11
+position = "left"
+radius = 0
+scale = 1.1500000096857548
+thickness = 42
+widget_spacing = 8
+
+[control_center]
+width = 600
+
+    [control_center.media]
+    show_visualizer = false
+
+[dock]
+cross_axis_padding = 15
+icon_size = 42
+item_spacing = 36
+radius = 13
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@winit" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 807.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@winit"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 462.0
+    cy = 874.0
+    output = "winit"
+    placement_height = 1056.0
+    placement_width = 924.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@winit".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[shell]
+corner_radius_scale = 1.6000000238418579
+launch_apps_as_systemd_services = true
+
+    [shell.launcher]
+    width = 560
+
+    [shell.shadow]
+    alpha = 0.56999998725950718
+    direction = "down_left"
+
+[theme]
+community_palette = "Coral and Sea"
+mode = "dark"
+source = "community"
+wallpaper_scheme = "muted"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "ghostty", "helix", "niri", "qt" ]
+
+[wallpaper]
+directory = "/etc/nixos"
+
+    [wallpaper.default]
+    path = "~/.config/noctalia/wallpaper.jpg"
+
+[weather]
+enabled = false
